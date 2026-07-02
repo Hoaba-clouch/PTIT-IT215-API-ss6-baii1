@@ -17,3 +17,4 @@ def get_product_detail(product_id: int):
         "message": "Không tìm thấy sản phẩm"
     }
 #1 Khi gọi GET /products/1 trả về 404 vì không tìm thấy đường dẫn
+#1 Khi gọi GET /products/1 trả về 404 vì không tìm thấy đường dẫn
